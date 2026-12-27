@@ -1,34 +1,52 @@
-# Hi, I'm Ali
+<div align="center">
 
-I'm a Computer Science student at FH Campus Wien, in my 3rd semester. I'm at the start of my IT career and looking for a Werkstudent job or internship in Vienna.
+<img src="assets/banner.svg" alt="Ali Kia — Computer Science student at FH Campus Wien, Vienna" width="100%"/>
 
-## What I'm learning now
+<br/>
 
-- Python, and building small AI agents with the Claude API and MCP
-- Networking and IT security basics
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
+
+</div>
+
+## About
+
+I'm in my 3rd semester of Computer Science at FH Campus Wien, at the start of my IT career, and looking for a Werkstudent job or internship in Vienna. Right now I'm learning Python in depth, building small AI agents with the Claude API and MCP, and studying networking and IT security basics.
+
+## <img src="assets/footfun-logo.svg" alt="FootFun logo" width="30" align="top"/> Featured — FootFun
+
+An app for friend groups who play football together: plan games, see who's coming, pick fair teams, and track every goal. I decide what gets built and write the requirements; AI agents (Claude) write the code, and I review and test it before it is merged.
+
+`TypeScript` · `React Native` · `Node.js` · `PostgreSQL` — in progress, code private for now.
 
 ## Projects
 
-**FootFun** (in progress): an app for friend groups who play football together, to plan games and see who is coming. I decide what gets built and write the requirements. AI agents (Claude) write the code, and I review and test it before it is merged. Built with TypeScript, React Native, Node.js and PostgreSQL. The code is private for now.
+**Life Tracker** *(in progress)* — Software Engineering team project: a web app for tracking job applications and shared household tasks. Requirements and design so far.
 
-**Life Tracker** (in progress): a team project from my Software Engineering course. It is a web app for tracking job applications and shared household tasks. So far we have worked on the requirements and the design.
+**Versioned Deployment with Bash and SSH** — DevOps lab: scripts that build a web app on one Ubuntu machine, deploy it to a second, switch versions, and run a health check.
 
-**Versioned Deployment with Bash and SSH**: a lab from my DevOps course. My scripts build a web app on one Ubuntu machine, copy it to a second one, switch to the new version and run a health check. The web app itself was provided by the course.
+**[Theater Seat Reservation](https://github.com/KikiZimmermann/Datenbanken)** — Databases team project (Java, JSP, Hibernate, MySQL). I worked on the data model and database schema.
 
-**[Theater Seat Reservation](https://github.com/KikiZimmermann/Datenbanken)**: a team project from my Databases course, with Java, JSP, Hibernate and MySQL. I worked mainly on the data model and the database schema.
+**[KanUBake](https://github.com/KikiZimmermann/Web-KanUbake)** — custom cake design web app, team of four (JavaScript, MySQL). I worked on login and sessions with JWT, the cake analysis API, and email drafts.
 
-**[KanUBake](https://github.com/KikiZimmermann/Web-KanUbake)**: a web app for designing custom cakes, built in a team of four with JavaScript and MySQL. I worked on login and sessions with JWT, the cake analysis API and the email drafts.
+**[Concurrent File Processing](https://github.com/einkaf/Concurrent-File-Processing-System)** — Operating Systems exercise in Python: processing CSV files in parallel with threads and semaphores.
 
-**[Concurrent File Processing](https://github.com/einkaf/Concurrent-File-Processing-System)**: a Python exercise from my Operating Systems course. It processes several CSV files at the same time with threads and semaphores.
+**[KanUEscape](https://github.com/KikiZimmermann/KanUEscape)** — escape room game in Java and JavaFX, team of four. I worked on collision logic and the bookshelf puzzle.
 
-**[KanUEscape](https://github.com/KikiZimmermann/KanUEscape)**: an escape room game in Java and JavaFX, built in a team of four in my first semester. I worked on the collision logic and the bookshelf puzzle.
+## Skills
 
-## What I've worked with
+**Languages** — Python, Java, JavaScript, C#, SQL, Bash
+**Tools** — Linux, Git, Docker, MySQL
+**Networking** — Cisco labs: VLANs, routing, DHCP
 
-- **Languages:** Python, Java, JavaScript, C#, SQL, Bash
-- **Tools:** Linux, Git, Docker, MySQL
-- **Networking:** Cisco labs (VLANs, routing, DHCP)
+---
 
-## Contact
+<div align="center">
 
-I speak German and English. The best way to reach me is [LinkedIn](https://linkedin.com/in/ali-kia-it).
+German · English — [LinkedIn](https://linkedin.com/in/ali-kia-it)
+
+</div>
