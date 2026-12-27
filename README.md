@@ -17,7 +17,7 @@
 
 I'm in my 3rd semester of Computer Science at FH Campus Wien, at the start of my IT career, and looking for a Werkstudent job or internship in Vienna. Right now I'm learning Python in depth, building small AI agents with the Claude API and MCP, and studying networking and IT security basics.
 
-## Featured — FootFun
+## <img src="assets/footfun-logo.svg" alt="FootFun logo" width="30" align="top"/> Featured — FootFun
 
 An app for friend groups who play football together: plan games, see who's coming, pick fair teams, and track every goal. I decide what gets built and write the requirements; AI agents (Claude) write the code, and I review and test it before it is merged.
 
